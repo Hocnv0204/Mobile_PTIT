@@ -12,6 +12,42 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Mobile_0603">
         <activity
+            android:name=".Ex7ServiceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ex6EmailShareActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Ex5EmailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ex4CameraActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ex3PickImageActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ex2DialActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ex1MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ex1RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ex1LoginActivity"
+            android:exported="false" />
+        <service
+            android:name=".MyService"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
